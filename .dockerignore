@@ -1,0 +1,13 @@
+.git
+.gitignore
+build
+.plans
+tools
+docs
+tests
+scripts
+*.md
+.vscode
+.idea
+**/__pycache__
+*.pyc

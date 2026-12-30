@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+cmake-build-*/
+Testing/
+*.o
+*.obj
+*.a
+*.so
+*.out
+
+# IDE / Editor files
+.vscode/
+.idea/
+CMakeLists.txt.user
+compile_commands.json
+*.swp
+*~
+.DS_Store
+
+# Python / helper scripts
+__pycache__/
+*.pyc
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local planning & agent tooling (never push)
+.plans/
+tools/planner/
