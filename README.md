@@ -20,7 +20,13 @@ Think of `hs` like a well-run restaurant:
 
 ## Try it in 60 seconds
 
-### With Docker
+### One command (no clone, no build)
+
+```bash
+docker run --rm -p 8080:8080 ghcr.io/odonald-gif/multithreaded-http-server-cpp:v0.1.0
+```
+
+### Build locally with Docker
 
 ```bash
 docker build -t hs . && docker run --rm -p 8080:8080 hs
